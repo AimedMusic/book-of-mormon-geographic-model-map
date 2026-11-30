@@ -32,7 +32,7 @@
       <article class="model-card">
         <div class="card-top"><span class="category">${escapeHTML(model.family)}</span><span class="status-pill ${model.status === "lead" ? "lead" : ""}">${model.status === "lead" ? "Research lead" : "Cataloged"}</span></div>
         <h3>${escapeHTML(model.name)}</h3>
-        ${model.proponents?.length ? `<p class="model-byline">By ${escapeHTML(model.proponents.join(" · "))}</p>` : ""}
+        ${model.proponents?.length ? `<p class="model-byline">${model.recordKind === "Model family overview" ? "Proponents include" : "By"} ${escapeHTML(model.proponents.join(" · "))}</p>` : ""}
         <p>${escapeHTML(model.summary)}</p>
         <div class="card-bottom"><span class="card-region">${escapeHTML(model.region)}</span><button class="card-open" data-model="${escapeHTML(model.id)}">View profile ↗</button></div>
       </article>`;
