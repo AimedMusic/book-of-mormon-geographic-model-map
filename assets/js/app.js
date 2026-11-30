@@ -74,6 +74,7 @@
       </div>` : ""}
       ${model.primaryWorks?.length ? `<section class="profile-publications"><h3>Principal publications and source trail</h3><ul>${model.primaryWorks.map(work => `<li>${escapeHTML(work)}</li>`).join("")}</ul></section>` : ""}
       ${model.profileNote ? `<aside class="profile-note"><strong>Research note</strong><p>${escapeHTML(model.profileNote)}</p></aside>` : ""}
+      ${model.sourceBasis ? `<aside class="source-basis"><strong>Source basis</strong><p>${escapeHTML(model.sourceBasis)}</p>${model.lastReviewed ? `<small>Reviewed for this project: ${escapeHTML(model.lastReviewed)}</small>` : ""}</aside>` : ""}
       <div class="dialog-fields">${fields.map(([label, value]) => `<section class="dialog-field"><h3>${escapeHTML(label)}</h3><p>${escapeHTML(value)}</p></section>`).join("")}</div>
       <h3 class="dialog-section">Questions for further research</h3>
       <ul class="dialog-list">${(model.questions || []).map(q => `<li>${escapeHTML(q)}</li>`).join("")}</ul>
