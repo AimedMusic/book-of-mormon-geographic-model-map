@@ -2,7 +2,7 @@
 
 An independent, source-led educational project for exploring and comparing proposed Book of Mormon geography models.
 
-## Project status: Version 0.3 — visual redesign
+## Project status: Version 0.3.1 — profile and layout repair
 
 The current static site includes:
 
@@ -10,6 +10,8 @@ The current static site includes:
 - 23 source-register entries linking to scholarly overviews, original or proponent publications, library records, and secondary model catalogs.
 - Searchable model library and status filter.
 - Model detail profiles organized into four readable sections: Overview, Geography, Arguments & questions, and Sources.
+- Redesigned profile header, clearer publication and geography panels, and larger reading areas.
+- Profiles close from the Close button, Back to atlas button, Escape key, or clicking outside the panel.
 - Larger typography, clearer hierarchy, more whitespace, simplified navigation, and a mobile-friendly layout.
 - Two-model comparison using straightforward selectors instead of a long checkbox list.
 - Two- or three-model comparison table.
@@ -46,7 +48,7 @@ For a public repository on GitHub Free:
 
 The website's entry file, `index.html`, must remain at the repository root.
 
-## Version 0.3 design changes\n\nThe visitor interface was simplified after usability feedback: the primary navigation now has four destinations; the homepage presents three clear starting models and a short explanation of how to use the atlas; the catalog uses researcher/region search and family/type filters; the comparison page selects exactly two proposals; and long model details are divided into tabs. The map workspace remains available from the Research page instead of occupying a primary navigation slot.\n\n## Project structure
+## Version 0.3 design changes\n\nThe visitor interface was simplified after usability feedback. A follow-up repair pass added a more deliberate atlas illustration, redesigned the profile header and content panels, and explicit close/back controls with backdrop dismissal. The visitor interface changes include: the primary navigation now has four destinations; the homepage presents three clear starting models and a short explanation of how to use the atlas; the catalog uses researcher/region search and family/type filters; the comparison page selects exactly two proposals; and long model details are divided into tabs. The map workspace remains available from the Research page instead of occupying a primary navigation slot.\n\n## Project structure
 
 - `index.html` — page structure and content sections.
 - `assets/css/styles.css` — responsive layout and visual design.
