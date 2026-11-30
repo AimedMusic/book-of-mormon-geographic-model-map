@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An independent, source-led guide to proposed Book of Mormon geography models. Explore, research, and compare proposals without treating any location as confirmed.">
+  <meta name="theme-color" content="#f4f0e7">
+  <title>Book of Mormon Geographic Model Map</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="data/site-data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Book of Mormon Geographic Model Map home" data-nav="home">
+      <span class="brand-mark" aria-hidden="true">✧</span>
+      <span class="brand-copy"><strong>Book of Mormon</strong><span>Geographic Model Map</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-nav="home">Overview</button>
+      <button class="nav-link" data-nav="models">Model library</button>
+      <button class="nav-link" data-nav="compare">Compare</button>
+      <button class="nav-link" data-nav="maps">Map workspace</button>
+      <button class="nav-link" data-nav="research">Research guide</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-view active" id="view-home" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> An independent research project</div>
+          <h1 id="home-title">Many proposals.<br><em>One place to explore.</em></h1>
+          <p class="hero-lede">Explore proposed Book of Mormon geographies, examine the ideas behind them, and compare their claims with sources in view.</p>
+          <div class="hero-actions">
+            <button class="button button-dark" data-nav="models">Explore the models <span aria-hidden="true">↗</span></button>
+            <button class="button button-quiet" data-nav="compare">Compare proposals</button>
+          </div>
+          <p class="hero-note">No single geographic identification is presented here as confirmed.</p>
+        </div>
+        <div class="hero-art" aria-label="Decorative antique-inspired compass and contour illustration" role="img">
+          <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-ring ring-three"></div>
+          <div class="art-cross"></div><div class="art-needle"></div>
+          <span class="art-north">N</span><span class="art-east">E</span><span class="art-south">S</span><span class="art-west">W</span>
+          <span class="art-label">THE GEOGRAPHY QUESTION</span>
+        </div>
+      </div>
+
+      <div class="notice-band">
+        <span class="notice-icon" aria-hidden="true">i</span>
+        <p><strong>A note on certainty.</strong> This project catalogs proposals and the arguments made for them. Inclusion is not an endorsement, and a proposed match is not the same thing as an established historical identification.</p>
+      </div>
+
+      <section class="section-block">
+        <div class="section-heading">
+          <div><div class="eyebrow">Start exploring</div><h2>A research atlas, not a verdict.</h2></div>
+          <p>Use the library to discover proposals, the comparison tool to examine them side by side, and the research guide to evaluate sources.</p>
+        </div>
+        <div class="feature-grid">
+          <button class="feature-card" data-nav="models"><span class="feature-number">01</span><span class="feature-symbol">⌕</span><strong>Model library</strong><span>Browse documented proposals and developing research leads.</span><span class="feature-arrow">Explore library →</span></button>
+          <button class="feature-card" data-nav="compare"><span class="feature-number">02</span><span class="feature-symbol">⇄</span><strong>Compare models</strong><span>Review geography, key claims, and documentation using consistent fields.</span><span class="feature-arrow">Open comparison →</span></button>
+          <button class="feature-card" data-nav="maps"><span class="feature-number">03</span><span class="feature-symbol">◎</span><strong>Map workspace</strong><span>See which proposals have source maps ready for careful geospatial work.</span><span class="feature-arrow">Visit map workspace →</span></button>
+          <button class="feature-card" data-nav="research"><span class="feature-number">04</span><span class="feature-symbol">▤</span><strong>Research guide</strong><span>Learn how we record evidence, distinguish claims, and cite materials.</span><span class="feature-arrow">Read methodology →</span></button>
+        </div>
+      </section>
+
+      <section class="section-block compact-top">
+        <div class="section-heading"><div><div class="eyebrow">First research batch</div><h2>Models in the starting catalog</h2></div><button class="text-button" data-nav="models">View all entries →</button></div>
+        <div class="model-grid preview-grid" id="home-models"></div>
+      </section>
+    </section>
+
+    <section class="page-view" id="view-models" aria-labelledby="models-title" hidden>
+      <div class="page-intro">
+        <div class="eyebrow">Explore the catalog</div>
+        <h1 id="models-title">Model library</h1>
+        <p>Browse proposed geographies and research leads. Entries are deliberately labeled by documentation status so an early lead is not mistaken for a fully researched model.</p>
+      </div>
+      <div class="catalog-tools">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="model-search" type="search" placeholder="Search models, regions, proponents, or terms…" autocomplete="off"><kbd>Search</kbd></label>
+        <label class="select-wrap"><span class="sr-only">Filter by status</span><select id="status-filter"><option value="all">All documentation statuses</option><option value="cataloged">Cataloged proposal</option><option value="lead">Research lead</option></select></label>
+      </div>
+      <div class="catalog-meta"><span id="results-count" aria-live="polite">Loading entries…</span><span>Sorted alphabetically</span></div>
+      <div class="model-grid" id="model-grid"></div>
+      <div class="empty-state" id="empty-state" hidden><strong>No matching entries.</strong><span>Try a broader search or clear the status filter.</span></div>
+      <div class="editorial-callout"><strong>Know of another proposal?</strong><p>We want to include lesser-known, historical, and unconventional proposals too. Each entry will need enough bibliographic detail to identify what was actually proposed.</p><button class="button button-outline" data-nav="research">See submission standards</button></div>
+    </section>
+
+    <section class="page-view" id="view-compare" aria-labelledby="compare-title" hidden>
+      <div class="page-intro">
+        <div class="eyebrow">Examine differences</div>
+        <h1 id="compare-title">Compare proposals</h1>
+        <p>Select two or three entries to compare the same categories. Empty fields mean the starter catalog has not yet documented that information; they do not mean the model has no answer.</p>
+      </div>
+      <div class="compare-builder">
+        <div class="compare-builder-head"><div><strong>Choose models</strong><span>Select up to three</span></div><span class="selection-count" id="selection-count">0 / 3 selected</span></div>
+        <div class="compare-options" id="compare-options"></div>
+        <div class="compare-actions"><button class="button button-dark" id="run-compare" disabled>Build comparison <span aria-hidden="true">→</span></button><button class="button button-quiet" id="clear-compare">Clear selection</button></div>
+      </div>
+      <div class="comparison-result" id="comparison-result" aria-live="polite"><div class="empty-compare"><span class="empty-compare-icon">⇄</span><strong>Your comparison will appear here.</strong><span>Choose at least two proposals above to get started.</span></div></div>
+      <p class="fine-print">Comparison fields summarize what is documented in this project's starter dataset. Every substantive claim will need source-level review before publication.</p>
+    </section>
+
+    <section class="page-view" id="view-maps" aria-labelledby="maps-title" hidden>
+      <div class="page-intro">
+        <div class="eyebrow">Geographic visualization</div>
+        <h1 id="maps-title">Map workspace</h1>
+        <p>A responsible map begins with a source. This first release sets up the map workflow without placing invented pins or boundaries on a modern map.</p>
+      </div>
+      <div class="map-workspace">
+        <div class="map-panel">
+          <div class="map-panel-top"><span class="map-label">MAP DATA STATUS</span><span class="status-dot"></span><span class="map-status">Awaiting source review</span></div>
+          <div class="map-placeholder">
+            <div class="map-grid-lines"></div>
+            <div class="map-center-mark"><span></span><i></i><b>MAP LAYERS<br>NOT YET PLOTTED</b></div>
+            <div class="map-caption map-caption-left">SOURCE FIRST</div><div class="map-caption map-caption-right">THEN PLOT</div>
+          </div>
+          <div class="map-legend"><span><i class="legend-outline"></i> Original source map</span><span><i class="legend-point"></i> Verified location</span><span><i class="legend-dash"></i> Reconstructed boundary</span></div>
+        </div>
+        <aside class="map-sidebar"><div class="eyebrow">Our mapping standard</div><h2>Show the source. Label the interpretation.</h2><p>We'll preserve original maps when rights allow, record their publication details, and distinguish source locations from points we georeference ourselves.</p><ol class="mapping-steps"><li><span>01</span><div><strong>Find the original map</strong><small>Book, article, pamphlet, or proponent's published map.</small></div></li><li><span>02</span><div><strong>Record what it identifies</strong><small>Place names, boundaries, scale, orientation, and date.</small></div></li><li><span>03</span><div><strong>Digitize transparently</strong><small>Document any uncertainty or modern interpretation.</small></div></li></ol></aside>
+      </div>
+      <div class="section-heading map-queue-heading"><div><div class="eyebrow">Next mapping tasks</div><h2>Source-map queue</h2></div><p>Entries will move into the map only after an attributable map or sufficiently precise location claim is identified.</p></div>
+      <div class="table-wrap"><table class="data-table"><thead><tr><th>Entry</th><th>Current mapping status</th><th>Next step</th></tr></thead><tbody id="map-queue"></tbody></table></div>
+    </section>
+
+    <section class="page-view" id="view-research" aria-labelledby="research-title" hidden>
+      <div class="page-intro">
+        <div class="eyebrow">Project standards</div>
+        <h1 id="research-title">Research guide</h1>
+        <p>Our goal is a transparent, even-handed reference. This page explains how an entry earns its place and how evidence will be presented.</p>
+      </div>
+      <div class="research-layout">
+        <div class="research-main">
+          <article class="research-card"><span class="chapter-index">01 / SCOPE</span><h2>What counts as a model?</h2><p>A proposal should identify a geographic setting or a meaningful set of locations for Book of Mormon events. We will distinguish a developed published model from an informal suggestion, a historical interpretation, or a research lead that still needs attribution.</p></article>
+          <article class="research-card"><span class="chapter-index">02 / EVIDENCE</span><h2>Separate claims from evaluation</h2><p>Each profile will identify what the proponent says, what sources they cite, what independent scholarship says, and what criticisms or unresolved questions have been raised. We will not turn an advocate's argument into an uncontested fact.</p></article>
+          <article class="research-card"><span class="chapter-index">03 / MAPS</span><h2>Never invent precision</h2><p>Original maps, approximate regions, reconstructed coordinates, and modern archaeological locations are different kinds of information. Each will be labeled separately. A pin will not appear simply because a place name seems like a plausible match.</p></article>
+          <article class="research-card"><span class="chapter-index">04 / SOURCES</span><h2>Trace important statements</h2><p>We will prefer original publications for describing a model, scholarly sources for independent context, and official statements for institutional positions. Every important geographic identification should link to a page, publication, or archival record that supports that specific claim.</p></article>
+        </div>
+        <aside class="source-sidebar"><div class="eyebrow">Research starting points</div><h2>Useful catalogs & references</h2><div id="source-list" class="source-list"></div><div class="source-note">These are discovery resources, not blanket endorsements of every claim they contain. Individual profile claims still need their own supporting citations.</div></aside>
+      </div>
+      <div class="editorial-callout"><strong>Editorial rule</strong><p>When sources disagree, we will show the disagreement and cite both sides where possible. We will not score a model as “correct” or “incorrect” by editorial fiat.</p></div>
+    </section>
+
+    <section class="detail-overlay" id="detail-overlay" hidden aria-modal="true" role="dialog" aria-labelledby="detail-title">
+      <div class="detail-backdrop" data-close-detail></div>
+      <div class="detail-panel"><button class="detail-close" id="detail-close" aria-label="Close model details">×</button><div id="detail-content"></div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><span class="brand-mark" aria-hidden="true">✧</span><div><strong>Book of Mormon Geographic Model Map</strong><span>An independent educational research project</span></div></div>
+    <div class="footer-links"><button data-nav="research">Methodology</button><a href="https://github.com/" target="_blank" rel="noopener noreferrer">Project code ↗</a></div>
+    <p class="footer-disclaimer">This project is independent and is not affiliated with or endorsed by The Church of Jesus Christ of Latter-day Saints or any other religious organization. Model inclusion does not imply endorsement or confirmation.</p>
+    <p class="copyright">© <span id="current-year"></span> · Built to encourage careful comparison and open inquiry.</p>
+  </footer>
+</body>
+</html>
