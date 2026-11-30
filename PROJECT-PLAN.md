@@ -14,7 +14,7 @@ Build an independent, educational, source-led directory and comparison atlas for
 6. Record copyright and reuse permission for maps and images before republishing them.
 7. Prefer free, open, and locally stored technologies; do not add paid APIs or subscriptions without explicit project approval.
 
-## Current prototype — Version 0.3
+## Current prototype — Version 0.3.1
 
 - [x] Responsive single-page static website.
 - [x] Searchable model catalog with cataloged / research-lead distinction.
@@ -26,11 +26,14 @@ Build an independent, educational, source-led directory and comparison atlas for
 - [x] Redesign homepage with clear next steps and project facts.
 - [x] Increase typography, spacing, contrast, and mobile layout.
 - [x] Organize model profiles into four tabs.
+- [x] Redesign profile header, quick-reference panel, geography cards, source cards, and profile footer.
+- [x] Add Close and Back to atlas controls, Escape-key dismissal, and click-outside dismissal.
+- [x] Replace the decorative contour ellipses with a self-contained SVG globe illustration.
 - [x] Replace the long comparison checkbox list with two model selectors.
 - [x] No JavaScript framework, build step, external font, map tile service, API key, or backend.
 - [x] Add six author-specific profiles: Sorenson 1955/1985, Meldrum / Heartland 2003–2007, Ferguson–Hunter 1950, Pate 2002, Poulsen 2004, and Sudweeks 2013.
 
-## Roadmap\n\n### Phase 0 — Usability and visual hierarchy\n- [x] Reduce visible navigation and competing calls to action.\n- [x] Increase body text size and whitespace.\n- [x] Keep detailed information available but reveal it progressively.\n- [ ] Conduct owner-led desktop and mobile usability review.
+## Roadmap\n\n### Phase 0 — Usability and visual hierarchy\n- [x] Reduce visible navigation and competing calls to action.\n- [x] Increase body text size and whitespace.\n- [x] Keep detailed information available but reveal it progressively.\n- [ ] Conduct owner-led desktop and mobile usability review after the 0.3.1 repair.
 
 ### Phase 1 — Foundation
 - [x] Create repository and static-site structure.
