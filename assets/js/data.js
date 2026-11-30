@@ -188,8 +188,7 @@ window.BOOK_OF_MORMON_DATA = {
       ],
       "recordKind": "Model family overview",
       "proponents": [
-        "Rod L. Meldrum (prominent advocate; see author-specific profile)",
-        "Other advocates and map variants require individual records."
+        "Rod L. Meldrum (one prominent advocate)"
       ],
       "proposedDate": "No single date; this is a family of proposals with multiple proponents and evolving map versions.",
       "primaryWorks": [
@@ -233,9 +232,8 @@ window.BOOK_OF_MORMON_DATA = {
       ],
       "recordKind": "Model family overview",
       "proponents": [
-        "John L. Sorenson (see the separate 1955 / 1985 profile)",
-        "Thomas S. Ferguson and Milton R. Hunter (see the separate 1950 profile)",
-        "Other Mesoamerican proponents and variants require individual records."
+        "John L. Sorenson (one prominent proponent)",
+        "Thomas S. Ferguson and Milton R. Hunter (earlier, distinct model)"
       ],
       "proposedDate": "Multiple distinct proposals from the 1940s onward; see author-specific records.",
       "primaryWorks": [
