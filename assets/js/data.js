@@ -3,7 +3,7 @@ window.BOOK_OF_MORMON_DATA = {
   sources: [
     {id:"byu-geographies",name:"Book of Mormon Geographies — BYU Studies",kind:"Academic overview",url:"https://byustudies.byu.edu/article/book-of-mormon-geographies",note:"Overview of geography-model discussions and selected proposals."},
     {id:"byu-library-guide",name:"Book of Mormon Geography — BYU Library research guide",kind:"Research guide",url:"https://guides.lib.byu.edu/c.php?g=216544&p=1429442",note:"Bibliographic starting point; the list is not exhaustive or an endorsement."},
-    {id:"fair-models",name:"Book of Mormon Geography: Models — FAIR",kind:"Model catalog",url:"https://en.wikipedia.org/wiki/Book_of_Mormon_geography",note:"Use as a discovery aid and verify details against cited original publications."},
+    {id:"fair-models",name:"Book of Mormon Geography: Models — FAIR",kind:"Model catalog",url:"https://en.fairlatterdaysaints.org/answers/Book_of_Mormon/Geography/Models",note:"Use as a discovery aid and verify details against cited original publications."},
     {id:"bmonline-maps",name:"Book of Mormon Online — Maps",kind:"Map collection",url:"https://bookofmormon.online/map",note:"Collection of proposed geography maps to investigate and attribute individually."},
     {id:"church-geography",name:"Book of Mormon Geography — Church Gospel Topics",kind:"Official Church resource",url:"https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=eng",note:"Official Church discussion; distinguish official statements from proposed identifications."}
   ],
