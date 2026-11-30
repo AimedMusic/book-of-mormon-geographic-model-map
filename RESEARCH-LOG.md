@@ -42,11 +42,12 @@ Sources:
 - BYU ScholarsArchive, *The Geography of Book of Mormon Events: A Sourcebook*: https://scholarsarchive.byu.edu/mi/38/
 - BYU ScholarsArchive, *Mormon's Map*: https://scholarsarchive.byu.edu/mi/54/
 
-**Published questions and critiques:** Andrew H. Hedges's 2008 “The Narrow Neck of Land” discusses the day-and-a-half journey and argues that Panama or possibly Costa Rica may fit some textual constraints better than Tehuantepec. Hedges explicitly says this is not a proof that Tehuantepec is impossible. Deanne G. Matheny's 1993 essay, “Does the Shoe Fit? A Critique of the Limited Tehuantepec Geography,” is another published critique, especially on directionality. Sorenson published a response to Matheny; both should be consulted.
+**Published questions and critiques:** Andrew H. Hedges's 2008 “The Narrow Neck of Land” discusses the day-and-a-half journey and argues that Panama or possibly Costa Rica may fit some textual constraints better than Tehuantepec. Hedges explicitly says this is not a proof that Tehuantepec is impossible. Deanne G. Matheny's 1993 essay, “Does the Shoe Fit? A Critique of the Limited Tehuantepec Geography,” is another published critique, especially on directionality. Sorenson published a 1994 response, “Vive Zapato! Hurray for the Shoe!”; both should be consulted.
 
 Sources:
 - Andrew H. Hedges, “The Narrow Neck of Land,” *The Religious Educator* 9, no. 3 (2008): https://rsc.byu.edu/sites/default/files/pub_content/pdf/The_Narrow_%E2%80%8BNeck_of_Land.pdf
 - Deanne G. Matheny, “Does the Shoe Fit? A Critique of the Limited Tehuantepec Geography,” in *New Approaches to the Book of Mormon* (1993): https://bhroberts.org/records/SrcFhj-HFS47g/deanne_g_matheny_critiques_john_sorensons_geography_model_on_the_issue_of_directionality
+- John L. Sorenson, “Vive Zapato! Hurray for the Shoe!” (1994), published response: https://scholarsarchive.byu.edu/msr/vol6/iss1/11/
 - Religious Studies Center bibliography: https://rsc.byu.edu/book-mormon-studies/appendix
 
 ## 2. Heartland family
