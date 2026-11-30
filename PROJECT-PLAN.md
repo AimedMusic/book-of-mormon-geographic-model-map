@@ -14,7 +14,7 @@ Build an independent, educational, source-led directory and comparison atlas for
 6. Record copyright and reuse permission for maps and images before republishing them.
 7. Prefer free, open, and locally stored technologies; do not add paid APIs or subscriptions without explicit project approval.
 
-## Current prototype — Version 0.2
+## Current prototype — Version 0.3
 
 - [x] Responsive single-page static website.
 - [x] Searchable model catalog with cataloged / research-lead distinction.
@@ -22,10 +22,15 @@ Build an independent, educational, source-led directory and comparison atlas for
 - [x] Two- or three-model comparison table.
 - [x] Map workspace that intentionally contains no proposed coordinates.
 - [x] Research guide, source register, and project roadmap.
+- [x] Simplify navigation to four primary destinations.
+- [x] Redesign homepage with clear next steps and project facts.
+- [x] Increase typography, spacing, contrast, and mobile layout.
+- [x] Organize model profiles into four tabs.
+- [x] Replace the long comparison checkbox list with two model selectors.
 - [x] No JavaScript framework, build step, external font, map tile service, API key, or backend.
 - [x] Add six author-specific profiles: Sorenson 1955/1985, Meldrum / Heartland 2003–2007, Ferguson–Hunter 1950, Pate 2002, Poulsen 2004, and Sudweeks 2013.
 
-## Roadmap
+## Roadmap\n\n### Phase 0 — Usability and visual hierarchy\n- [x] Reduce visible navigation and competing calls to action.\n- [x] Increase body text size and whitespace.\n- [x] Keep detailed information available but reveal it progressively.\n- [ ] Conduct owner-led desktop and mobile usability review.
 
 ### Phase 1 — Foundation
 - [x] Create repository and static-site structure.
