@@ -7,7 +7,7 @@ An independent, source-led educational project for exploring and comparing propo
 The current static site includes:
 
 - 22 catalog records: broad model-family overviews, author-specific model records, and clearly marked research leads.
-- 22 source-register entries linking to scholarly overviews, original or proponent publications, library records, and secondary model catalogs.
+- 23 source-register entries linking to scholarly overviews, original or proponent publications, library records, and secondary model catalogs.
 - Searchable model library and status filter.
 - Model detail panels showing proponents, development dates, principal publications, proposed lands, key geographic identifications, research notes, and source links.
 - Two- or three-model comparison table.
