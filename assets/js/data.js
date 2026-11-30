@@ -154,6 +154,13 @@ window.BOOK_OF_MORMON_DATA = {
       "kind": "Secondary model catalog",
       "url": "https://fairlatterdaysaints.org/answers/Book_of_Mormon_geography/External_models_table",
       "note": "A comparative table of selected external geography proposals, including Meldrum and Sudweeks."
+    },
+    {
+      "id": "sorenson-viva-zapato",
+      "name": "John L. Sorenson, “Vive Zapato! Hurray for the Shoe!” (1994)",
+      "kind": "Proponent response to published critique",
+      "url": "https://scholarsarchive.byu.edu/msr/vol6/iss1/11/",
+      "note": "Sorenson's published response to Deanne G. Matheny's 1993 critique of the limited Tehuantepec geography."
     }
   ],
   "models": [
@@ -639,7 +646,7 @@ window.BOOK_OF_MORMON_DATA = {
       "cumorah": "Cerro Vigía in southern Veracruz is the correlate listed in FAIR's Sorenson model summary.",
       "landing": "Central America (the summary does not specify one exact landing site).",
       "evidence": "Sorenson's published method compares the Book of Mormon's internal descriptions—topography, distances, directions, climate, settlement, and civilization—with Mesoamerican geography and cultural history. His 2000 Mormon's Map separately reconstructs an internal map from the text.",
-      "objections": "Andrew H. Hedges (2008) argues that the Tehuantepec isthmus may be too wide under Sorenson's proposed day-and-a-half travel range and discusses Panama or Costa Rica as alternatives. Deanne G. Matheny (1993) critiques the model's directional assumptions. Sorenson published a response to Matheny; both the critique and response should be read in context.",
+      "objections": "Andrew H. Hedges (2008) argues that the Tehuantepec isthmus may be too wide under Sorenson's proposed day-and-a-half travel range and discusses Panama or Costa Rica as alternatives. Deanne G. Matheny (1993) critiques the model's directional assumptions. Sorenson published a response in 1994, “Vive Zapato! Hurray for the Shoe!” Both critique and response should be read in context.",
       "mapStatus": "Sorenson's published works include maps; the BYU ScholarsArchive hosts the bibliographic record and downloadable text for Mormon's Map. No map image is republished here.",
       "questions": [
         "Which edition and map figure is being used for a location?",
@@ -654,7 +661,8 @@ window.BOOK_OF_MORMON_DATA = {
         "hedges-geographies",
         "hedges-narrow-neck",
         "matheny-tehuantepec-critique",
-        "rsc-geography-bibliography"
+        "rsc-geography-bibliography",
+        "sorenson-viva-zapato"
       ],
       "landNorthward": "South-central Mexico, according to FAIR's Sorenson 1955 model table.",
       "landSouthward": "From the Isthmus of Tehuantepec toward El Salvador, according to FAIR's Sorenson 1955 model table.",
