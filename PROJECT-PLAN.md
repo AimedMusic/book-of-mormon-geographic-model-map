@@ -14,15 +14,16 @@ Build an independent, educational, source-led directory and comparison atlas for
 6. Record copyright and reuse permission for maps and images before republishing them.
 7. Prefer free, open, and locally stored technologies; do not add paid APIs or subscriptions without explicit project approval.
 
-## Current prototype
+## Current prototype — Version 0.2
 
-- Responsive single-page static website.
-- Searchable model catalog with a cataloged / research-lead distinction.
-- Model detail dialog with standardized comparison fields.
-- Two- or three-model comparison table.
-- Map workspace that intentionally contains no proposed coordinates.
-- Research guide and discovery bibliography.
-- No JavaScript framework, build step, external font, map tile service, API key, or backend.
+- [x] Responsive single-page static website.
+- [x] Searchable model catalog with cataloged / research-lead distinction.
+- [x] Author-specific profiles with proponents, dates, principal works, north/south lands, geographic claims, source basis, and review date.
+- [x] Two- or three-model comparison table.
+- [x] Map workspace that intentionally contains no proposed coordinates.
+- [x] Research guide, source register, and project roadmap.
+- [x] No JavaScript framework, build step, external font, map tile service, API key, or backend.
+- [x] Add six author-specific profiles: Sorenson 1955/1985, Meldrum / Heartland 2003–2007, Ferguson–Hunter 1950, Pate 2002, Poulsen 2004, and Sudweeks 2013.
 
 ## Roadmap
 
@@ -30,21 +31,27 @@ Build an independent, educational, source-led directory and comparison atlas for
 - [x] Create repository and static-site structure.
 - [x] Add homepage, model library, comparison, map workspace, and research guide.
 - [x] Add starter discovery records and transparent uncertainty labels.
-- [ ] Test on desktop and mobile browsers.
-- [ ] Enable GitHub Pages.
+- [x] Test JavaScript syntax, model/source references, and required files.
+- [ ] Complete desktop and mobile browser testing with project owner.
+- [x] Enable GitHub Pages (owner completed setting).
 
 ### Phase 2 — Source verification
-- [ ] Create a research record for each named proposal.
-- [ ] Identify the original proponent, original publication, date, edition, page, and map.
-- [ ] Separate distinct versions within broad families.
-- [ ] Verify each detailed claim against its supporting source.
-- [ ] Record critiques and proponent responses with attribution.
+- [x] Add author-specific publication histories and source links for the first six profiles.
+- [x] Record key proposed land northward / land southward and geographic identifications where a source summary supplies them.
+- [x] Flag the Poulsen 2004 table / narrative discrepancy rather than silently resolving it.
+- [ ] Inspect the original 1950 Ferguson–Hunter maps directly.
+- [ ] Compare Sorenson's published map editions and sourcebook summaries.
+- [ ] Review the complete Meldrum map sequence and separate later revisions.
+- [ ] Obtain and check Pate's 2002 book and map in full.
+- [ ] Locate Sudweeks's original publication; it remains a research lead.
+- [ ] Collect published responses / critiques for each named proposal.
+- [ ] Verify the primary source and map edition for every remaining model-directory entry.
 
 ### Phase 3 — Model profiles
-- [ ] Complete author-specific model profiles.
-- [ ] Add consistent scriptural and geographic reference fields.
-- [ ] Add publication and researcher bibliographies.
-- [ ] Add a change log and editorial review date to each profile.
+- [x] Add consistent profile fields for proponents, date, publications, scope, neck, Sidon, Cumorah, landing, evidence, critiques, and map status.
+- [ ] Add explicit page / figure / map citations to every individual geographic claim.
+- [ ] Add bibliographies and researcher profiles.
+- [ ] Add a change log and editorial review date to every completed profile.
 
 ### Phase 4 — Interactive maps
 - [ ] Decide on a free, local-data mapping approach.
@@ -65,6 +72,7 @@ Build an independent, educational, source-led directory and comparison atlas for
 - Model family / version
 - Publication title, date, edition, and page references
 - Proposed geographic scope
+- Land northward and land southward
 - Lehi's landing location
 - Land of Nephi and land of Zarahemla
 - River Sidon
@@ -81,9 +89,9 @@ Build an independent, educational, source-led directory and comparison atlas for
 
 ## Current catalog cautions
 
-The catalog is a discovery starting point, not a complete or authoritative census of every model. The broad labels may cover multiple distinct proposals. The Book of Mormon Online map index lists Costa Rica (attributed there to James Lee Warr), Panama, Delmarva, Sri Lanka (with Adam's Bridge identified as the narrow neck), Sulawesi, Kamchatka, and an African setting (attributed there to Embaye Melekin). These are cataloged as discovery records, not completed source-verified profiles. The Idaho entry remains an unverified research lead because the intended proposal has not yet been identified.
+The catalog is a discovery starting point, not a complete or authoritative census of every model. Broad labels can cover multiple distinct proposals. “Cataloged” means a traceable listing and a starting source record exist; it does not mean that all details have been verified against the original publication, or that the geography has been established. “Research lead” indicates that a named suggestion or secondary catalog record has not yet been tied to a sufficiently verified primary publication.
 
-The Church of Jesus Christ of Latter-day Saints, academic authors, model proponents, and critics should each be represented accurately and separately. Do not imply that a proposed map is an official Church position unless an official source explicitly says so.
+The Heartland and Mesoamerican entries are family overviews; individual variants are separate records. The Meldrum profile reflects one early cataloged formulation and notes that proponents have adjusted maps over time. The Idaho entry remains an unverified research lead because the intended proposal has not yet been identified.
 
 ## How to contribute research
 
@@ -93,6 +101,6 @@ For each source, save:
 - Exact page / figure / map number
 - Short neutral summary of the claim
 - Whether the source is primary, secondary, advocacy, critique, or reference material
-- Any reuse restrictions for maps or figures
+- Any reuse restrictions for maps and figures
 
 A discovery index can point us toward a claim, but the claim should not be treated as verified until the original source is checked.
