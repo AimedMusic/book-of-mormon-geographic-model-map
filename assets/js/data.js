@@ -54,9 +54,9 @@ window.BOOK_OF_MORMON_DATA = {
       sources:["byu-geographies","byu-library-guide","fair-models"]
     },
     {
-      id:"andean",name:"Andean / South American Proposals",family:"South American proposals",status:"cataloged",region:"Andean South America",
+      id:"andean",name:"Andes Proposal",family:"South American proposals",status:"cataloged",region:"Andes mountain range, South America",
       summary:"A family of proposals locating some or all Book of Mormon settings in the Andes or neighboring regions of South America.",
-      overview:"South American and Andean proposals differ in the regions, routes, and archaeological settings they identify. Record each distinct proponent and publication rather than treating these proposals as a single unified theory.",
+      overview:"The Book of Mormon Online map collection describes an Andes-focused South American model advocated by Del and Devon DowDell. Its original publication, route, and named location claims need to be reviewed. Record each distinct proponent and publication rather than treating these proposals as a single unified theory.",
       scope:"Different proposals focus on different parts of the Andes and neighboring regions.",
       narrowNeck:"No family-wide identification; record only an attributed proposal.",
       riverSidon:"No family-wide identification; requires the specific publication.",
@@ -69,9 +69,9 @@ window.BOOK_OF_MORMON_DATA = {
       sources:["byu-geographies","byu-library-guide","fair-models"]
     },
     {
-      id:"baja",name:"Baja California Proposals",family:"North American proposals",status:"cataloged",region:"Baja California Peninsula, Mexico",
+      id:"baja",name:"Baja California Proposal",family:"North American proposals",status:"cataloged",region:"Baja California Peninsula, Mexico",
       summary:"Proposals that use the Baja California peninsula as a principal part of the proposed setting.",
-      overview:"Baja California recurs in Book of Mormon geography discussions. Specific versions may differ in how they identify lands, coastal features, a narrow neck, and other locations. The original author and publication must be identified before describing a particular map.",
+      overview:"The Book of Mormon Online map collection attributes a Baja Peninsula model to Lynn A. Rosenvall and David L. Rosenvall. The profile should be checked against their original publication. Specific versions may differ in how they identify lands, coastal features, a narrow neck, and other locations. The original author and publication must be identified before describing a particular map.",
       scope:"Baja California Peninsula; proposed extent and named locations vary by author.",
       narrowNeck:"Do not infer a match from the peninsula’s shape alone. Verify the proponent’s own identification.",
       riverSidon:"Not recorded until a specific source is identified.",
@@ -99,11 +99,11 @@ window.BOOK_OF_MORMON_DATA = {
       sources:["bmonline-maps","byu-library-guide"]
     },
     {
-      id:"panama",name:"Panama Proposal",family:"Central American proposals",status:"cataloged",region:"Panama and the isthmus of Central America",
-      summary:"A named Panama-focused geography proposal to investigate in the published map collections.",
+      id:"panama",name:"Panama Proposal",family:"Central American proposals",status:"cataloged",region:"Panama, Central America",
+      summary:"A Panamanian model is listed in the Book of Mormon Online map collection and described there as relying on Panama as the narrow neck. The original source and exact proposed locations need to be reviewed.",
       overview:"Panama appears as a named geographic proposal in the broader map-catalog landscape. This entry is a discovery record: its proponent, map, and detailed geographical claims still need to be traced to an original publication.",
       scope:"Panama region; exact extent unknown pending source review.",
-      narrowNeck:"Not recorded pending author and source verification.",
+      narrowNeck:"The Book of Mormon Online map index describes this proposal as relying on Panama as the narrow neck; verify against the original proponent publication.",
       riverSidon:"Not recorded pending source verification.",
       cumorah:"Not recorded pending source verification.",
       landing:"Not recorded pending source verification.",
@@ -114,8 +114,8 @@ window.BOOK_OF_MORMON_DATA = {
       sources:["bmonline-maps","byu-library-guide"]
     },
     {
-      id:"costa-rica",name:"Costa Rica Proposal",family:"Central American proposals",status:"cataloged",region:"Costa Rica and neighboring Central America",
-      summary:"A Costa Rica-focused map entry to investigate as a distinct proposal or variant.",
+      id:"costa-rica",name:"Costa Rica Proposal",family:"Central American proposals",status:"cataloged",region:"Costa Rica, Central America",
+      summary:"A Costa Rican model is listed in the Book of Mormon Online map collection and attributed there to James Lee Warr. The original source and full argument still need to be reviewed.",
       overview:"Costa Rica is included as a researchable geographic proposal in map-discovery material. Before treating it as a distinct model, verify its author, publication, and whether it is independent or a regional variant of another proposal.",
       scope:"Costa Rica region; exact boundaries unknown pending original source review.",
       narrowNeck:"Not recorded pending author-specific verification.",
@@ -174,11 +174,11 @@ window.BOOK_OF_MORMON_DATA = {
       sources:["byu-geographies","byu-library-guide"]
     },
     {
-      id:"sri-lanka",name:"Sri Lanka / India Proposal",family:"International proposals",status:"lead",region:"Sri Lanka and southern India",
-      summary:"An unconventional geographic suggestion to investigate; its original proponent and publication are not yet verified.",
+      id:"sri-lanka",name:"Sri Lanka / India Proposal",family:"International proposals",status:"cataloged",region:"Sri Lanka and southern India",
+      summary:"A Sri Lanka and India geography model is listed in the Book of Mormon Online map collection; its description identifies Adam’s Bridge as the proposed narrow neck. The original proponent publication still needs review.",
       overview:"This name is retained as a research lead because it was raised as a possible model for the project's inventory. We have not yet established a reliable primary source, author, or stable published map for it. It must not be presented as an established model until that work is done.",
       scope:"Sri Lanka and southern India are the suggested region; the actual claim remains unverified.",
-      narrowNeck:"No verified identification.",
+      narrowNeck:"The Book of Mormon Online map index describes Adam’s Bridge as the proposed narrow neck; verify this against the original model source.",
       riverSidon:"No verified identification.",
       cumorah:"No verified identification.",
       landing:"No verified identification.",
@@ -189,8 +189,8 @@ window.BOOK_OF_MORMON_DATA = {
       sources:["byu-library-guide"]
     },
     {
-      id:"sulawesi",name:"Sulawesi Proposal",family:"International proposals",status:"lead",region:"Sulawesi, Indonesia",
-      summary:"An unconventional proposal name retained for source verification.",
+      id:"sulawesi",name:"Sulawesi Proposal",family:"International proposals",status:"cataloged",region:"Sulawesi, Indonesia",
+      summary:"An Indonesian geography model focused on the island of Sulawesi is listed in the Book of Mormon Online map collection. The specific author and original publication remain to be identified.",
       overview:"Sulawesi was suggested as a possible geography proposal. A distinct proponent and reliable original publication have not yet been verified. Keep it as a lead until a primary source is located.",
       scope:"Sulawesi, Indonesia, is the suggested area; model boundaries are unverified.",
       narrowNeck:"No verified identification.",
@@ -204,8 +204,8 @@ window.BOOK_OF_MORMON_DATA = {
       sources:["byu-library-guide"]
     },
     {
-      id:"kamchatka",name:"Kamchatka Proposal",family:"International proposals",status:"lead",region:"Kamchatka Peninsula, Russia",
-      summary:"An unconventional proposal name retained for source verification.",
+      id:"kamchatka",name:"Kamchatka Proposal",family:"International proposals",status:"cataloged",region:"Kamchatka Peninsula, Russia",
+      summary:"A Russian geographic model centered on the Kamchatka Peninsula is listed in the Book of Mormon Online map collection. Its specific author and original publication remain to be identified.",
       overview:"Kamchatka was suggested as a possible geography proposal. A proponent, publication, and original map have not yet been verified. It remains a research lead, not a confirmed cataloged model.",
       scope:"Kamchatka Peninsula is the suggested area; no model boundary is verified.",
       narrowNeck:"No verified identification.",
@@ -219,8 +219,8 @@ window.BOOK_OF_MORMON_DATA = {
       sources:["byu-library-guide"]
     },
     {
-      id:"africa",name:"African Proposals",family:"International proposals",status:"cataloged",region:"Various proposed regions in Africa",
-      summary:"Alternative African geography suggestions discussed in broad geography surveys.",
+      id:"africa",name:"African Proposal",family:"International proposals",status:"cataloged",region:"Africa; exact proposed setting requires source review",
+      summary:"The Book of Mormon Online map collection lists an African setting and attributes it to Embaye Melekin. The specific publication and full geographic claims need to be reviewed.",
       overview:"Some broad geography discussions mention African suggestions. This is a category-level discovery record, not one unified African model. Specific proponents, regions, publications, and maps must be separated before detailed comparison.",
       scope:"Not one defined region; individual suggestions must be identified.",
       narrowNeck:"No single identification.",
