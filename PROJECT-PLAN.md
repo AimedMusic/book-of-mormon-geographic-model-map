@@ -81,7 +81,7 @@ Build an independent, educational, source-led directory and comparison atlas for
 
 ## Current catalog cautions
 
-The catalog is a discovery starting point, not a complete or authoritative census of every model. The broad labels may cover multiple distinct proposals. Entries marked "Research lead" are not yet verified as independently published models. For example, Sri Lanka, Sulawesi, Kamchatka, and Idaho remain leads until a named proponent and reliable original source are located.
+The catalog is a discovery starting point, not a complete or authoritative census of every model. The broad labels may cover multiple distinct proposals. The Book of Mormon Online map index lists Costa Rica (attributed there to James Lee Warr), Panama, Delmarva, Sri Lanka (with Adam's Bridge identified as the narrow neck), Sulawesi, Kamchatka, and an African setting (attributed there to Embaye Melekin). These are cataloged as discovery records, not completed source-verified profiles. The Idaho entry remains an unverified research lead because the intended proposal has not yet been identified.
 
 The Church of Jesus Christ of Latter-day Saints, academic authors, model proponents, and critics should each be represented accurately and separately. Do not imply that a proposed map is an official Church position unless an official source explicitly says so.
 
