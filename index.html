@@ -39,15 +39,27 @@
           </div>
           <p class="hero-footnote">No geographic model is presented as confirmed. Every proposal is treated as a proposal.</p>
         </div>
-        <div class="hero-visual" aria-label="Decorative topographic illustration">
-          <div class="visual-topline"><span>THE GEOGRAPHY QUESTION</span><span>01 / OPEN ATLAS</span></div>
-          <div class="topo-art">
-            <span class="topo-line line-one"></span><span class="topo-line line-two"></span><span class="topo-line line-three"></span><span class="topo-line line-four"></span><span class="topo-line line-five"></span>
-            <span class="topo-marker marker-one"></span><span class="topo-marker marker-two"></span><span class="topo-marker marker-three"></span>
-            <span class="topo-label label-one">NORTH</span><span class="topo-label label-two">SOUTH</span>
-            <span class="topo-compass">N<br><b>✳</b></span>
-          </div>
-          <div class="visual-caption"><span>Explore interpretations, not conclusions.</span><span>✧</span></div>
+        <div class="hero-visual" aria-label="Decorative globe and atlas illustration">
+          <div class="visual-topline"><span>THE BOOK OF MORMON</span><span>GEOGRAPHY ATLAS · 01</span></div>
+          <svg class="atlas-globe" viewBox="0 0 520 390" role="img" aria-label="Abstract globe illustration with latitude and longitude lines">
+            <defs>
+              <clipPath id="globe-clip"><circle cx="260" cy="190" r="145"/></clipPath>
+              <linearGradient id="globe-fill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8f3e8"/><stop offset="1" stop-color="#d8e1d6"/></linearGradient>
+            </defs>
+            <circle cx="260" cy="190" r="151" fill="url(#globe-fill)" stroke="#6e8576" stroke-width="1.2"/>
+            <g clip-path="url(#globe-clip)" fill="none" stroke="#82998a" stroke-width="1.15" opacity=".76">
+              <ellipse cx="260" cy="190" rx="145" ry="43"/>
+              <ellipse cx="260" cy="190" rx="145" ry="89"/>
+              <ellipse cx="260" cy="190" rx="72" ry="145"/>
+              <ellipse cx="260" cy="190" rx="122" ry="145"/>
+              <path d="M108 190H412M260 37V343M132 105Q260 165 388 105M132 275Q260 215 388 275"/>
+              <path d="M150 55Q260 190 150 325M370 55Q260 190 370 325"/>
+            </g>
+            <circle cx="260" cy="190" r="151" fill="none" stroke="#456451" stroke-width="1.5"/>
+            <path d="M260 20V47M260 333V360M90 190H117M403 190H430" stroke="#a87846" stroke-width="2"/>
+            <circle cx="260" cy="190" r="5" fill="#a9684d"/>
+          </svg>
+          <div class="visual-caption"><span>Explore interpretations, not conclusions.</span><span class="visual-index">FIELD ATLAS / 001</span></div>
         </div>
       </section>
 
@@ -157,9 +169,15 @@
     </div>
   </footer>
 
-  <dialog id="model-dialog" class="model-dialog">
-    <div class="dialog-header"><span class="dialog-kicker">MODEL PROFILE</span><button class="dialog-close" id="dialog-close" aria-label="Close model profile">×</button></div>
-    <div id="dialog-content"></div>
+  <dialog id="model-dialog" class="model-dialog" aria-labelledby="profile-dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <div><span class="dialog-kicker">THE GEOGRAPHY ATLAS</span><span class="dialog-header-subtitle">MODEL PROFILE</span></div>
+        <button class="dialog-close" id="dialog-close" aria-label="Close model profile"><span>×</span><span>Close</span></button>
+      </div>
+      <div id="dialog-content"></div>
+      <div class="dialog-footer"><span>Press Esc or click outside this panel to return to the atlas.</span><button id="dialog-back" class="dialog-back">Back to atlas <span aria-hidden="true">→</span></button></div>
+    </div>
   </dialog>
 </body>
 </html>
