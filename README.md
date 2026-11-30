@@ -2,9 +2,27 @@
 
 An independent, source-led educational project for exploring and comparing proposed Book of Mormon geography models.
 
-## Project status
+## Project status: Version 0.2
 
-This is an early static-site prototype. Its model records are catalog seeds, not completed research profiles. Inclusion does not imply endorsement or historical confirmation.
+The current static site includes:
+
+- 22 catalog records: broad model-family overviews, author-specific model records, and clearly marked research leads.
+- 22 source-register entries linking to scholarly overviews, original or proponent publications, library records, and secondary model catalogs.
+- Searchable model library and status filter.
+- Model detail panels showing proponents, development dates, principal publications, proposed lands, key geographic identifications, research notes, and source links.
+- Two- or three-model comparison table.
+- Map workspace that deliberately avoids unsupported coordinates or reconstructed boundaries.
+- Research guide and project roadmap.
+
+The six new author-specific profiles in Version 0.2 are Sorenson (1955/1985), Meldrum / Heartland (2003–2007), Ferguson–Hunter (1950), Pate (2002), Poulsen (2004), and Sudweeks (2013).
+
+## Important catalog distinction
+
+“Model family” and “author-specific model” are not interchangeable. For example, Heartland and Mesoamerican are broad families containing multiple proponents and changing map versions. A specific location claim should be attached to the author, publication, and map edition that actually makes it.
+
+A “Cataloged” label means that a traceable catalog record and source trail have been identified. It does not mean the geographic identification is historically confirmed. “Research lead” indicates that a secondary listing or suggestion exists but the original proponent publication has not yet been identified or checked.
+
+Inclusion is not endorsement. Claims by proponents, scholarly discussion, critiques, and responses are attributed separately. The project does not claim that any proposed New World geography has been confirmed.
 
 ## Run locally
 
@@ -31,16 +49,20 @@ The website's entry file, `index.html`, must remain at the repository root.
 - `index.html` — page structure and content sections.
 - `assets/css/styles.css` — responsive layout and visual design.
 - `assets/js/app.js` — navigation, search, filters, detail panels, and comparison behavior.
-- `data/site-data.js` — model and source records.
+- `assets/js/data.js` — model and source records.
 - `PROJECT-PLAN.md` — development roadmap and research standards.
+- `RESEARCH-LOG.md` — source notes and Version 0.2 research decisions.
 
 ## Research and accuracy policy
 
-The model entries in `data/site-data.js` are starter catalog records. Discovery catalogs can help identify proposals to investigate, but they do not prove every claim attached to an entry. Before publishing detailed claims, record the original author, publication title, date, page or map reference, and a source that supports the exact claim.
+For every significant claim, record the original author, publication title, date, page or map reference, and a source that supports the exact claim. Discovery catalogs are useful for identifying proposals, but they are not substitutes for original publications.
 
 Distinguish:
+
 - a model family from an individual author's specific version;
+- an original publication from a secondary model summary;
 - a proponent's claim from independently established archaeological or historical evidence;
+- published criticism from the proponent's response;
 - an original published map from a modern reconstruction;
 - a documented model from an unverified research lead.
 
@@ -48,10 +70,10 @@ The map workspace deliberately avoids invented pins, borders, or coordinates. Ad
 
 ## No-cost design
 
-The initial version is static and does not depend on subscriptions, paid APIs, a hosted database, or an external JavaScript package. GitHub Pages availability and usage remain subject to GitHub's current plan limits and terms.
+The site is static and does not depend on subscriptions, paid APIs, a hosted database, or an external JavaScript package. GitHub Pages availability and usage remain subject to GitHub's current plan limits and terms.
 
 GitHub Pages does not provide server-side accounts, comments, or form processing. Any future interactive feature that requires a server will be evaluated for a genuinely free and sustainable option before adoption.
 
 ## Licensing
 
-No project-wide reuse license has been selected. Third-party maps, photographs, articles, and other material must retain their own copyright and licensing terms. Do not assume that material found online is free to republish.
+No project-wide reuse license has been selected. Third-party maps, photographs, articles, and other material must retain their own copyright and licensing terms. Do not assume that material found online is free to republish. The project links to copyrighted publications rather than copying their maps or text.
