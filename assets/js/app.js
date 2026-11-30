@@ -131,20 +131,26 @@
       </section>`;
 
     $("#dialog-content").innerHTML = `
-      <div class="dialog-meta"><span class="category">${escapeHTML(model.family)}</span><span class="status-pill ${statusClass(model)}">${escapeHTML(entryType(model))}</span></div>
-      <h2 class="profile-title">${escapeHTML(model.name)}</h2>
-      <p class="dialog-region">${escapeHTML(model.region)}</p>
-      <div class="profile-tabs" role="tablist" aria-label="Model profile sections">
-        <button class="profile-tab" role="tab" aria-selected="true" data-profile-tab="overview">Overview</button>
-        <button class="profile-tab" role="tab" aria-selected="false" data-profile-tab="geography">Geography</button>
-        <button class="profile-tab" role="tab" aria-selected="false" data-profile-tab="evidence">Arguments & questions</button>
-        <button class="profile-tab" role="tab" aria-selected="false" data-profile-tab="sources">Sources</button>
-      </div>
+      <section class="profile-hero">
+        <div class="profile-hero-copy">
+          <div class="dialog-meta"><span class="category">${escapeHTML(model.family)}</span><span class="status-pill ${statusClass(model)}">${escapeHTML(entryType(model))}</span></div>
+          <h2 class="profile-title" id="profile-dialog-title">${escapeHTML(model.name)}</h2>
+          <p class="dialog-region">${escapeHTML(model.region)}</p>
+        </div>
+        <aside class="profile-index-card"><span>ATLAS ENTRY</span><strong>${String(data.models.findIndex(item => item.id === model.id) + 1).padStart(2,"0")}</strong><small>Research record</small></aside>
+      </section>
+      <nav class="profile-tabs" role="tablist" aria-label="Model profile sections">
+        <button class="profile-tab" type="button" role="tab" aria-selected="true" data-profile-tab="overview">Overview</button>
+        <button class="profile-tab" type="button" role="tab" aria-selected="false" data-profile-tab="geography">Proposed geography</button>
+        <button class="profile-tab" type="button" role="tab" aria-selected="false" data-profile-tab="evidence">Arguments & questions</button>
+        <button class="profile-tab" type="button" role="tab" aria-selected="false" data-profile-tab="sources">Sources</button>
+      </nav>
       ${overviewPanel}${geographyPanel}${evidencePanel}${sourcesPanel}`;
 
     const dialog = $("#model-dialog");
+    dialog.scrollTop = 0;
     if (typeof dialog.showModal === "function") dialog.showModal();
-    else alert(model.name + "\n\n" + model.overview);
+    else alert(model.name + "\\n\\n" + model.overview);
   }
 
   function setProfileTab(name) {
@@ -246,7 +252,19 @@
     $("#menu-toggle").setAttribute("aria-expanded", String(open));
   });
 
-  $("#dialog-close").addEventListener("click", () => $("#model-dialog").close());
+  const profileDialog = $("#model-dialog");
+  const closeProfile = () => {
+    if (profileDialog.open) profileDialog.close();
+  };
+  $("#dialog-close").addEventListener("click", closeProfile);
+  $("#dialog-back").addEventListener("click", closeProfile);
+  profileDialog.addEventListener("click", event => {
+    // When the event target is the dialog itself, the user clicked the backdrop.
+    if (event.target === profileDialog) closeProfile();
+  });
+  profileDialog.addEventListener("close", () => {
+    profileDialog.scrollTop = 0;
+  });
   $("#model-search").addEventListener("input", renderModels);
   $("#family-filter").addEventListener("change", renderModels);
   $("#status-filter").addEventListener("change", renderModels);
