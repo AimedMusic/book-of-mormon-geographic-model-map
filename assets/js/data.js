@@ -186,7 +186,7 @@ window.BOOK_OF_MORMON_DATA = {
       objections:"First identify the proposal and its actual claims before cataloging critiques.",
       mapStatus:"Research lead only; no map should be plotted.",
       questions:["Who first proposed this geography?","Is there a published book, article, or original map?","Is it a serious named model or an informal suggestion?"],
-      sources:["byu-library-guide"]
+      sources:["bmonline-maps","byu-library-guide"]
     },
     {
       id:"sulawesi",name:"Sulawesi Proposal",family:"International proposals",status:"cataloged",region:"Sulawesi, Indonesia",
@@ -201,7 +201,7 @@ window.BOOK_OF_MORMON_DATA = {
       objections:"Research only after identifying the actual claim.",
       mapStatus:"Research lead only; do not plot.",
       questions:["Is there a named proponent or publication?","What source first mentions this proposal?","Does a genuine model map exist?"],
-      sources:["byu-library-guide"]
+      sources:["bmonline-maps","byu-library-guide"]
     },
     {
       id:"kamchatka",name:"Kamchatka Proposal",family:"International proposals",status:"cataloged",region:"Kamchatka Peninsula, Russia",
@@ -216,7 +216,7 @@ window.BOOK_OF_MORMON_DATA = {
       objections:"Research after locating a proponent and establishing what was actually proposed.",
       mapStatus:"Research lead only; do not plot.",
       questions:["Who proposed this geography?","Can an original publication or map be found?","Is this a distinct proposal or an informal online comparison?"],
-      sources:["byu-library-guide"]
+      sources:["bmonline-maps","byu-library-guide"]
     },
     {
       id:"africa",name:"African Proposal",family:"International proposals",status:"cataloged",region:"Africa; exact proposed setting requires source review",
@@ -231,7 +231,7 @@ window.BOOK_OF_MORMON_DATA = {
       objections:"Identify individual versions before evaluating objections.",
       mapStatus:"Needs named proponents and original maps.",
       questions:["Which specific African proposals are being referenced?","Who authored each one and where was it published?","Are any of these fully developed models or informal suggestions?"],
-      sources:["byu-geographies","byu-library-guide"]
+      sources:["bmonline-maps","byu-geographies","byu-library-guide"]
     },
     {
       id:"idaho",name:"Idaho Proposal (unverified lead)",family:"Research leads",status:"lead",region:"Idaho, United States (suggested)",
