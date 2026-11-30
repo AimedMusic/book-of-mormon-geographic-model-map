@@ -19,3 +19,19 @@
 .button.compare-cta{background:#e2e9e1;color:var(--green-dark);font-weight:700;border-color:var(--green);display:inline-flex;align-items:center;gap:8px}
 .button.compare-cta:hover{background:#d5e0d5}
 @media(max-width:700px){.nav-link.compare-nav-link{margin-top:5px;text-align:center}}
+
+
+/* Version 0.2: richer author-specific model profiles and research provenance. */
+.model-byline{font-size:9px!important;color:var(--green)!important;margin:-3px 0 9px!important;line-height:1.45!important}
+.record-kind{display:inline-block;background:#e7e3d8;color:#6f705f;padding:4px 7px;font-size:8px;letter-spacing:.04em}
+.profile-meta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0}
+.profile-meta section{background:#e8e9e2;border:1px solid #d9dfd4;padding:12px}
+.profile-meta h3,.profile-publications h3,.profile-note strong,.source-basis strong{font-size:8px;letter-spacing:.12em;text-transform:uppercase;color:var(--green-dark);margin:0 0 6px;display:block}
+.profile-meta p{margin:0;color:var(--muted);font-size:10px;line-height:1.7}
+.profile-publications{padding:14px 16px;border:1px solid var(--line);background:#f7f4ec;margin:14px 0}
+.profile-publications ul{margin:5px 0 0;padding-left:17px;color:var(--muted);font-size:10px;line-height:1.8}
+.profile-note{margin:14px 0;padding:13px 15px;background:#efe6d5;border-left:3px solid var(--gold)}
+.profile-note p,.source-basis p{margin:0;color:#67685d;font-size:10px;line-height:1.75}
+.source-basis{margin:12px 0;padding:12px 15px;background:#e8e9e2;border:1px solid #d7ddd2}
+.source-basis small{display:block;margin-top:7px;color:#7b7e72;font-size:8px}
+@media(max-width:700px){.profile-meta{grid-template-columns:1fr}.record-kind{margin-top:3px}}
