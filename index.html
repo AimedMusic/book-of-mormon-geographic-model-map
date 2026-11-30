@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f2efe6">
+  <meta name="theme-color" content="#f7f6f1">
   <meta name="description" content="An independent, source-led atlas for exploring and comparing proposed Book of Mormon geography models.">
-  <title>Book of Mormon Geographic Model Map</title>
+  <title>Book of Mormon Geography Atlas</title>
   <link rel="stylesheet" href="assets/css/styles.css">
   <script src="assets/js/data.js" defer></script>
   <script src="assets/js/app.js" defer></script>
@@ -13,125 +13,152 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="#home" data-view="home" aria-label="Book of Mormon Geographic Model Map home">
-      <span class="brand-mark" aria-hidden="true">✧</span>
-      <span><strong>Book of Mormon</strong><small>Geographic Model Map</small></span>
+    <a class="brand" href="#home" data-view="home" aria-label="Book of Mormon Geography Atlas home">
+      <span class="brand-symbol" aria-hidden="true">✳</span>
+      <span class="brand-copy"><strong>Book of Mormon</strong><small>GEOGRAPHY ATLAS</small></span>
     </a>
-    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu <span aria-hidden="true">☰</span></button>
     <nav id="main-nav" class="main-nav" aria-label="Main navigation">
-      <button class="nav-link active" data-view="home">Overview</button>
-      <button class="nav-link" data-view="models">Model library</button>
-      <button class="nav-link compare-nav-link" data-view="compare">Compare Models</button>
-      <button class="nav-link" data-view="maps">Map workspace</button>
-      <button class="nav-link" data-view="research">Research guide</button>
+      <button class="nav-link active" data-view="home">Home</button>
+      <button class="nav-link" data-view="models">Explore models</button>
+      <button class="nav-link nav-compare" data-view="compare">Compare</button>
+      <button class="nav-link" data-view="research">Research</button>
     </nav>
   </header>
 
   <main id="main">
     <section class="view active" id="view-home">
-      <div class="hero">
+      <section class="hero">
         <div class="hero-copy">
-          <p class="eyebrow">Version 0.2 · Expanded source-led profiles</p>
-          <h1>Many proposals.<br><em>One place to explore.</em></h1>
-          <p class="hero-lede">Explore proposed Book of Mormon geographies, examine the ideas behind them, and compare their claims with sources in view.</p>
-          <div class="actions">
-            <button class="button primary" data-view="models">Explore the models <span aria-hidden="true">↗</span></button>
-            <button class="button secondary compare-cta" data-view="compare"><span aria-hidden="true">⇄</span> Compare Models</button>
+          <p class="eyebrow"><span class="eyebrow-dot"></span> An independent educational atlas</p>
+          <h1>One book.<br><em>Many proposed geographies.</em></h1>
+          <p class="hero-lede">Explore the places researchers have proposed, understand why they propose them, and compare the evidence and sources behind each idea.</p>
+          <div class="hero-actions">
+            <button class="button button-primary" data-view="models">Explore the models <span aria-hidden="true">→</span></button>
+            <button class="button button-quiet" data-view="compare"><span aria-hidden="true">⇄</span> Compare two models</button>
           </div>
-          <p class="hero-note">No single geographic identification is presented here as confirmed.</p>
+          <p class="hero-footnote">No geographic model is presented as confirmed. Every proposal is treated as a proposal.</p>
         </div>
-        <div class="hero-art" role="img" aria-label="Decorative compass rose">
-          <div class="compass-ring ring-a"></div><div class="compass-ring ring-b"></div>
-          <div class="compass-cross"></div><div class="compass-needle"></div>
-          <span class="north">N</span><span class="east">E</span><span class="south">S</span><span class="west">W</span>
-          <small>THE GEOGRAPHY QUESTION</small>
-        </div>
-      </div>
-
-      <aside class="notice"><strong>Research principle</strong><span>This site catalogs proposals and the arguments made for them. Inclusion is not an endorsement, and a proposed match is not the same as an established historical identification.</span></aside>
-
-      <section class="section">
-        <div class="section-heading">
-          <div><p class="eyebrow">Start exploring</p><h2>A research atlas, not a verdict.</h2></div>
-          <p>Discover proposals, examine them side by side, and use the research guide to evaluate sources.</p>
-        </div>
-        <div class="feature-grid">
-          <button class="feature-card" data-view="models"><span class="feature-number">01</span><span class="feature-icon">⌕</span><strong>Model library</strong><span>Browse documented proposals and developing research leads.</span><b>Explore library →</b></button>
-          <button class="feature-card" data-view="compare"><span class="feature-number">02</span><span class="feature-icon">⇄</span><strong>Compare models</strong><span>Review geography and key claims using consistent fields.</span><b>Open comparison →</b></button>
-          <button class="feature-card" data-view="maps"><span class="feature-number">03</span><span class="feature-icon">◎</span><strong>Map workspace</strong><span>Track which proposals have source maps ready for careful mapping.</span><b>Visit map workspace →</b></button>
-          <button class="feature-card" data-view="research"><span class="feature-number">04</span><span class="feature-icon">▤</span><strong>Research guide</strong><span>Learn how we record evidence, distinguish claims, and cite material.</span><b>Read methodology →</b></button>
+        <div class="hero-visual" aria-label="Decorative topographic illustration">
+          <div class="visual-topline"><span>THE GEOGRAPHY QUESTION</span><span>01 / OPEN ATLAS</span></div>
+          <div class="topo-art">
+            <span class="topo-line line-one"></span><span class="topo-line line-two"></span><span class="topo-line line-three"></span><span class="topo-line line-four"></span><span class="topo-line line-five"></span>
+            <span class="topo-marker marker-one"></span><span class="topo-marker marker-two"></span><span class="topo-marker marker-three"></span>
+            <span class="topo-label label-one">NORTH</span><span class="topo-label label-two">SOUTH</span>
+            <span class="topo-compass">N<br><b>✳</b></span>
+          </div>
+          <div class="visual-caption"><span>Explore interpretations, not conclusions.</span><span>✧</span></div>
         </div>
       </section>
-      <section class="section">
-        <div class="section-heading"><div><p class="eyebrow">Featured research profiles</p><h2>Start with a family or a named version.</h2></div><button class="text-link" data-view="models">View all 22 entries →</button></div>
-        <div class="model-grid" id="home-models"></div>
+
+      <section class="stat-strip" aria-label="Project contents">
+        <div><strong id="stat-models">—</strong><span>catalog entries</span></div>
+        <div><strong id="stat-profiles">—</strong><span>research profiles</span></div>
+        <div><strong id="stat-sources">—</strong><span>source references</span></div>
+        <p>Growing carefully, one source at a time.</p>
+      </section>
+
+      <section class="section section-featured">
+        <div class="section-heading">
+          <div><p class="eyebrow">A place to begin</p><h2>Explore a few starting points.</h2></div>
+          <button class="text-link" data-view="models">See every model <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="model-grid featured-grid" id="home-models"></div>
+      </section>
+
+      <section class="how-section">
+        <div class="how-intro"><p class="eyebrow">How to use the atlas</p><h2>Curiosity first.<br><em>Sources always.</em></h2><p>There is no need to know the geography debate before you begin. Start with a model, follow its claims, and compare it with another.</p></div>
+        <div class="how-steps">
+          <article><span>01</span><div><h3>Explore</h3><p>Find a model and learn who proposed it and what region it describes.</p></div></article>
+          <article><span>02</span><div><h3>Understand</h3><p>See how it identifies key places, rivers, lands, and geographic features.</p></div></article>
+          <article><span>03</span><div><h3>Compare</h3><p>Set two proposals side by side and follow the sources for yourself.</p></div></article>
+        </div>
+      </section>
+
+      <section class="editorial-note">
+        <span class="note-icon" aria-hidden="true">✳</span>
+        <div><strong>An open question deserves an honest comparison.</strong><p>This project is independent and educational. Inclusion does not equal endorsement, and a proposed location is not the same as an established historical identification.</p></div>
+        <button data-view="research" class="text-link">Our research standards →</button>
       </section>
     </section>
 
     <section class="view" id="view-models" hidden>
-      <div class="page-heading"><p class="eyebrow">Explore the catalog</p><h1>Model library</h1><p>Search proposed geographies and research leads. Status labels distinguish discovery leads from individually researched models.</p></div>
-      <div class="catalog-tools">
-        <label class="search-box"><span aria-hidden="true">⌕</span><input id="model-search" type="search" placeholder="Search models, regions, or keywords..." autocomplete="off"></label>
-        <label class="filter-label">Status
-          <select id="status-filter"><option value="all">All entries</option><option value="cataloged">Cataloged</option><option value="lead">Research lead</option></select>
-        </label>
+      <div class="page-heading">
+        <p class="eyebrow">The catalog</p><h1>Explore the models.</h1>
+        <p>Browse broad model families and individual researchers' versions. Open any profile to see the geography, publications, and research notes.</p>
       </div>
-      <p class="result-count" id="result-count" aria-live="polite"></p>
+      <div class="catalog-tools">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="model-search" type="search" placeholder="Search by model, researcher, or region…" autocomplete="off"></label>
+        <div class="filter-row">
+          <label class="filter-label"><span>Model family</span><select id="family-filter"><option value="all">All families</option></select></label>
+          <label class="filter-label"><span>Entry type</span><select id="status-filter"><option value="all">All entries</option><option value="family">Model family</option><option value="profile">Individual profile</option><option value="lead">Research lead</option></select></label>
+        </div>
+      </div>
+      <div class="results-heading"><p id="result-count" aria-live="polite"></p><button id="clear-filters" class="text-link">Clear filters</button></div>
       <div class="model-grid" id="model-grid"></div>
     </section>
 
     <section class="view" id="view-compare" hidden>
-      <div class="page-heading"><p class="eyebrow">Examine differences</p><h1>Compare proposals</h1><p>Choose two or three entries to compare their broad geographic descriptions and the status of their documentation.</p></div>
-      <div class="compare-builder">
-        <div class="compare-top"><strong>Select models</strong><span id="compare-count">0 of 3 selected</span></div>
-        <div class="compare-options" id="compare-options"></div>
-        <p class="helper">Comparisons are descriptive. A difference or apparent fit is not a verdict about historicity.</p>
-        <div class="compare-output" id="compare-output"><div class="empty-state"><span>⇄</span><strong>Your comparison will appear here.</strong><p>Select at least two models above.</p></div></div>
+      <div class="page-heading">
+        <p class="eyebrow">Side-by-side view</p><h1>Compare two models.</h1>
+        <p>Choose two proposals to see how their geographic claims differ. The comparison describes what each source says; it does not decide which model is correct.</p>
       </div>
-    </section>
-
-    <section class="view" id="view-maps" hidden>
-      <div class="page-heading"><p class="eyebrow">Cartographic workbench</p><h1>Map workspace</h1><p>A careful map begins with a specific source. This workspace tracks what is ready to map without inventing coordinates or boundaries.</p></div>
-      <div class="map-workspace">
-        <div class="map-panel">
-          <div class="map-panel-top"><strong>Source-first map canvas</strong><span class="status-pill">No verified layers loaded</span></div>
-          <div class="map-placeholder" role="img" aria-label="Illustrative map grid with no proposed locations plotted">
-            <div class="grid-lines"></div><div class="map-contour contour-one"></div><div class="map-contour contour-two"></div>
-            <div class="map-message"><span>◎</span><strong>Ready for documented geography</strong><small>No proposed locations or borders have been plotted.</small></div>
-            <small class="map-coordinates">ILLUSTRATIVE WORKSPACE · NOT A GEOGRAPHIC CLAIM</small>
-          </div>
-          <div class="map-legend"><span><i class="legend-source"></i> Source map pending</span><span><i class="legend-verified"></i> Verified location (none yet)</span></div>
-        </div>
-        <aside class="map-sidebar"><p class="eyebrow">Mapping standard</p><h2>Document first.<br>Plot second.</h2><p>For each location or boundary, we will record the exact proponent, publication, page or map, and the precision of the original claim.</p>
-          <ol class="steps"><li><b>01</b><span><strong>Find the original map</strong><small>Identify author, title, date, and edition.</small></span></li><li><b>02</b><span><strong>Record what it shows</strong><small>Separate labels, boundaries, and our interpretation.</small></span></li><li><b>03</b><span><strong>Digitize transparently</strong><small>Mark approximate placements as approximate.</small></span></li></ol>
-        </aside>
+      <div class="compare-picker">
+        <label class="compare-select"><span><b>01</b> First model</span><select id="compare-first"></select></label>
+        <div class="compare-symbol" aria-hidden="true">⇄</div>
+        <label class="compare-select"><span><b>02</b> Second model</span><select id="compare-second"></select></label>
       </div>
-      <section class="section"><div class="section-heading"><div><p class="eyebrow">Research queue</p><h2>Map records to investigate</h2></div></div><div class="queue-list" id="map-queue"></div></section>
+      <div id="compare-output" class="compare-output"></div>
+      <p class="compare-footnote">Blank or general descriptions mean that the current profile does not yet document a specific identification. See each profile's sources for further research.</p>
     </section>
 
     <section class="view" id="view-research" hidden>
-      <div class="page-heading"><p class="eyebrow">How to use this project</p><h1>Research guide</h1><p>A transparent method for comparing claims without overstating what the sources establish.</p></div>
-      <div class="research-layout">
-        <div class="research-main">
-          <article class="research-card"><span>01 · ATTRIBUTION</span><h2>Identify the exact proposal</h2><p>Broad labels such as “Mesoamerican” or “Heartland” can cover multiple authors and maps. Create author-specific records whenever a source allows it. Do not assume every proponent in a family makes the same identifications.</p></article>
-          <article class="research-card"><span>02 · PRIMARY SOURCES</span><h2>Start with the original publication</h2><p>Record the author's name, publication title, publication date, edition, page number, and map reference. Discovery catalogs help locate proposals, but should not substitute for the original source when describing its claims.</p></article>
-          <article class="research-card"><span>03 · EVIDENCE</span><h2>Separate claims from evaluation</h2><p>Distinguish what a proponent argues from independently established geography, archaeology, history, and chronology. Present criticisms and responses with attribution and sources.</p></article>
-          <article class="research-card"><span>04 · CARTOGRAPHY</span><h2>Do not invent precision</h2><p>Preserve the original map when possible. If a map is reconstructed, explain the method and label approximate positions. Never turn a vague textual description into an exact coordinate without stating the interpretive step.</p></article>
-          <article class="research-card"><span>05 · FAIRNESS</span><h2>Use the same questions for every model</h2><p>Apply a consistent profile: geographic scope, proposed lands and cities, narrow neck, River Sidon, Cumorah, landing location, evidence cited, objections, publications, and unresolved questions.</p></article>
-        </div>
-        <aside class="source-sidebar"><p class="eyebrow">Starting bibliography</p><h2>Research collections</h2><div id="source-list" class="source-list"></div><p class="source-note">These are discovery resources. Consult the original publications before attributing specific claims to individual models.</p></aside>
+      <div class="page-heading">
+        <p class="eyebrow">How the atlas is built</p><h1>Research with care.</h1>
+        <p>Our goal is to make the debate easier to understand without making the evidence look stronger—or weaker—than it is.</p>
       </div>
+      <div class="research-intro">
+        <div class="research-principles">
+          <article><span>01</span><div><h2>Attribute the claim</h2><p>Broad labels can cover different maps. We identify the individual researcher and version whenever possible.</p></div></article>
+          <article><span>02</span><div><h2>Follow the source</h2><p>Discovery catalogs help us find proposals. Original publications are needed to confirm what an author actually claimed.</p></div></article>
+          <article><span>03</span><div><h2>Separate claim from evidence</h2><p>A proponent's interpretation, independent archaeology, criticism, and a response are different kinds of information.</p></div></article>
+          <article><span>04</span><div><h2>Don't invent precision</h2><p>We do not plot exact locations or borders when a source only gives an approximate or illustrative description.</p></div></article>
+        </div>
+        <aside class="research-side">
+          <p class="eyebrow">Our promise</p><h2>Fair to the proposal.<br>Clear about the evidence.</h2>
+          <p>We do not rank models by popularity or present any location as settled. We show what is documented and what still needs research.</p>
+          <button class="button button-primary" data-view="maps">Open map research workspace →</button>
+        </aside>
+      </div>
+      <section class="section source-section">
+        <div class="section-heading"><div><p class="eyebrow">Research library</p><h2>Start with these sources.</h2></div></div>
+        <div class="source-featured" id="source-featured"></div>
+        <details class="all-sources"><summary>Browse the full source register <span id="source-count"></span></summary><div class="source-list" id="source-list"></div></details>
+      </section>
+    </section>
+
+    <section class="view" id="view-maps" hidden>
+      <div class="page-heading"><p class="eyebrow">Map research workspace</p><h1>Document first. Plot second.</h1><p>This is a holding space for source-based mapping. No unverified locations or invented borders are plotted.</p></div>
+      <div class="map-workspace">
+        <div class="map-panel"><div class="map-panel-top"><strong>Map research canvas</strong><span class="status-pill">No verified layers loaded</span></div>
+          <div class="map-placeholder" role="img" aria-label="Illustrative map canvas with no proposed locations plotted"><div class="grid-lines"></div><div class="map-contour contour-one"></div><div class="map-contour contour-two"></div><div class="map-message"><span>◎</span><strong>Ready for documented geography</strong><small>No proposed locations or borders have been plotted.</small></div><small class="map-coordinates">ILLUSTRATIVE WORKSPACE · NOT A GEOGRAPHIC CLAIM</small></div>
+        </div>
+        <aside class="map-sidebar"><p class="eyebrow">Mapping standard</p><h2>Every point needs a source.</h2><p>For each location or boundary, we will record the proponent, publication, page or map, and precision of the original claim.</p><ol class="steps"><li><b>01</b><span><strong>Find the original map</strong><small>Record author, title, date, and edition.</small></span></li><li><b>02</b><span><strong>Record what it shows</strong><small>Separate original labels from our interpretation.</small></span></li><li><b>03</b><span><strong>Digitize transparently</strong><small>Mark approximate locations as approximate.</small></span></li></ol><button class="text-link" data-view="models">Back to model library →</button></aside>
+      </div>
+      <section class="section"><div class="section-heading"><div><p class="eyebrow">Research queue</p><h2>Maps still to investigate</h2></div></div><div class="queue-list" id="map-queue"></div></section>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-brand"><span class="brand-mark">✧</span><span><strong>Book of Mormon Geographic Model Map</strong><small>An independent, source-led research project</small></span></div>
-    <p>This project is educational and comparative. It does not claim that any proposed geography has been historically confirmed.</p>
-    <small>Built as a free static website. Research entries are works in progress.</small>
+    <div class="footer-inner">
+      <a class="brand footer-brand" href="#home" data-view="home"><span class="brand-symbol">✳</span><span class="brand-copy"><strong>Book of Mormon</strong><small>GEOGRAPHY ATLAS</small></span></a>
+      <p>Independent. Educational. Source-led. A proposed geography is not a confirmed geography.</p>
+      <small>Built as a free, static website · <span id="footer-version">Version 0.3</span></small>
+    </div>
   </footer>
 
   <dialog id="model-dialog" class="model-dialog">
-    <form method="dialog"><button class="dialog-close" aria-label="Close model details">×</button></form>
+    <div class="dialog-header"><span class="dialog-kicker">MODEL PROFILE</span><button class="dialog-close" id="dialog-close" aria-label="Close model profile">×</button></div>
     <div id="dialog-content"></div>
   </dialog>
 </body>
