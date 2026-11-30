@@ -2,19 +2,21 @@
 
 An independent, source-led educational project for exploring and comparing proposed Book of Mormon geography models.
 
-## Project status: Version 0.2
+## Project status: Version 0.3 — visual redesign
 
 The current static site includes:
 
 - 22 catalog records: broad model-family overviews, author-specific model records, and clearly marked research leads.
 - 23 source-register entries linking to scholarly overviews, original or proponent publications, library records, and secondary model catalogs.
 - Searchable model library and status filter.
-- Model detail panels showing proponents, development dates, principal publications, proposed lands, key geographic identifications, research notes, and source links.
+- Model detail profiles organized into four readable sections: Overview, Geography, Arguments & questions, and Sources.
+- Larger typography, clearer hierarchy, more whitespace, simplified navigation, and a mobile-friendly layout.
+- Two-model comparison using straightforward selectors instead of a long checkbox list.
 - Two- or three-model comparison table.
 - Map workspace that deliberately avoids unsupported coordinates or reconstructed boundaries.
 - Research guide and project roadmap.
 
-The six new author-specific profiles in Version 0.2 are Sorenson (1955/1985), Meldrum / Heartland (2003–2007), Ferguson–Hunter (1950), Pate (2002), Poulsen (2004), and Sudweeks (2013).
+The six author-specific profiles added in Version 0.2 are Sorenson (1955/1985), Meldrum / Heartland (2003–2007), Ferguson–Hunter (1950), Pate (2002), Poulsen (2004), and Sudweeks (2013).
 
 ## Important catalog distinction
 
@@ -44,7 +46,7 @@ For a public repository on GitHub Free:
 
 The website's entry file, `index.html`, must remain at the repository root.
 
-## Project structure
+## Version 0.3 design changes\n\nThe visitor interface was simplified after usability feedback: the primary navigation now has four destinations; the homepage presents three clear starting models and a short explanation of how to use the atlas; the catalog uses researcher/region search and family/type filters; the comparison page selects exactly two proposals; and long model details are divided into tabs. The map workspace remains available from the Research page instead of occupying a primary navigation slot.\n\n## Project structure
 
 - `index.html` — page structure and content sections.
 - `assets/css/styles.css` — responsive layout and visual design.
