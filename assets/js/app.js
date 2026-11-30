@@ -32,6 +32,7 @@
       <article class="model-card">
         <div class="card-top"><span class="category">${escapeHTML(model.family)}</span><span class="status-pill ${model.status === "lead" ? "lead" : ""}">${model.status === "lead" ? "Research lead" : "Cataloged"}</span></div>
         <h3>${escapeHTML(model.name)}</h3>
+        ${model.proponents?.length ? `<p class="model-byline">By ${escapeHTML(model.proponents.join(" · "))}</p>` : ""}
         <p>${escapeHTML(model.summary)}</p>
         <div class="card-bottom"><span class="card-region">${escapeHTML(model.region)}</span><button class="card-open" data-model="${escapeHTML(model.id)}">View profile ↗</button></div>
       </article>`;
@@ -53,18 +54,26 @@
     if (!model) return;
     const fields = [
       ["Geographic scope", model.scope],
+      ["Land northward", model.landNorthward || "Not specified in this profile."],
+      ["Land southward", model.landSouthward || "Not specified in this profile."],
       ["Narrow neck of land", model.narrowNeck],
       ["River Sidon", model.riverSidon],
       ["Hill Cumorah", model.cumorah],
       ["Lehi's landing", model.landing],
-      ["Evidence and arguments", model.evidence],
+      ["Evidence and arguments described by proponents", model.evidence],
       ["Critiques and responses", model.objections],
       ["Map status", model.mapStatus]
     ];
     $("#dialog-content").innerHTML = `
-      <div class="dialog-meta"><span class="category">${escapeHTML(model.family)}</span><span class="status-pill ${model.status === "lead" ? "lead" : ""}">${escapeHTML(statusLabel(model))}</span></div>
+      <div class="dialog-meta"><span class="category">${escapeHTML(model.family)}</span><span class="status-pill ${model.status === "lead" ? "lead" : ""}">${escapeHTML(statusLabel(model))}</span>${model.recordKind ? `<span class="record-kind">${escapeHTML(model.recordKind)}</span>` : ""}</div>
       <h2>${escapeHTML(model.name)}</h2><p class="dialog-region">${escapeHTML(model.region)}</p>
       <p class="dialog-intro">${escapeHTML(model.overview)}</p>
+      ${(model.proponents?.length || model.proposedDate) ? `<div class="profile-meta">
+        ${model.proponents?.length ? `<section><h3>Proponent(s)</h3><p>${escapeHTML(model.proponents.join(" · "))}</p></section>` : ""}
+        ${model.proposedDate ? `<section><h3>Development / publication date</h3><p>${escapeHTML(model.proposedDate)}</p></section>` : ""}
+      </div>` : ""}
+      ${model.primaryWorks?.length ? `<section class="profile-publications"><h3>Principal publications and source trail</h3><ul>${model.primaryWorks.map(work => `<li>${escapeHTML(work)}</li>`).join("")}</ul></section>` : ""}
+      ${model.profileNote ? `<aside class="profile-note"><strong>Research note</strong><p>${escapeHTML(model.profileNote)}</p></aside>` : ""}
       <div class="dialog-fields">${fields.map(([label, value]) => `<section class="dialog-field"><h3>${escapeHTML(label)}</h3><p>${escapeHTML(value)}</p></section>`).join("")}</div>
       <h3 class="dialog-section">Questions for further research</h3>
       <ul class="dialog-list">${(model.questions || []).map(q => `<li>${escapeHTML(q)}</li>`).join("")}</ul>
@@ -162,7 +171,8 @@
     renderCompareOptions();
   });
 
-  $("#home-models").innerHTML = data.models.slice(0, 6).map(modelCard).join("");
+  const featuredIds = ["heartland", "sorenson-1955", "meldrum-heartland", "ferguson-hunter-1950", "pate-2002", "poulsen-2004"];
+  $("#home-models").innerHTML = featuredIds.map(id => byId.get(id)).filter(Boolean).map(modelCard).join("");
   renderModels();
   renderSources();
   renderMapQueue();
